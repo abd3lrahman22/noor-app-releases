@@ -1,17 +1,34 @@
 {
-  "versionCode": 300,
-  "versionName": "3.0.0",
-  "apk": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/v3.0.0/Noor-3.0.0.apk",
-  "apkSha256": "60acc589a31b1aaadcaf33b2aafa35a7bd370c42a654b956d522b76126683ea0",
-  "notes": "تحسينات: الصلاة أولًا، القبلة، أسماء الله الحسنى، قراءات للصلاة، وتصليح الأصوات",
+  "versionCode": 310,
+  "versionName": "3.1.0",
+  "apk": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/v3.1.0/Noor-3.1.0.apk",
+  "apkSha256": "996406e6eb5a7daeace13a96f4281c964324160b8bd69f39ca171a23e05f32e0",
+  "notes": "الصلاة أولًا ومعاها القبلة، أسماء الله الحسنى بشكل جديد، ٥٣ قراءة للصلاة بمعانيها، وتصليح الأصوات",
   "web": {
-    "build": 301,
-    "version": "3.0.0",
-    "zip": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/v3.0.0-fix301/noor-web-301.zip",
-    "sha256": "a886b36d8cee7c2948583c1ddc92e8952428223e501293f1ead74d51881c60b6",
-    "minNative": 300
+    "build": 310,
+    "version": "3.1.0",
+    "zip": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/v3.1.0/noor-web-310.zip",
+    "sha256": "3eb0a4d60de064bd7aa128e3c608058f9682ce17341888c2ad0e53624c0f03ca",
+    "minNative": 310
   },
-  "whatsNew": [],
+  "whatsNew": [
+    [
+      "🕌",
+      "الصلاة أولًا ومعاها القبلة"
+    ],
+    [
+      "✨",
+      "أسماء الله الحسنى بشكل جديد"
+    ],
+    [
+      "📖",
+      "٥٣ قراءة للصلاة بمعانيها"
+    ],
+    [
+      "🎙️",
+      "تصليح الأصوات"
+    ]
+  ],
   "voices": {},
   "voiceList": []
 }
