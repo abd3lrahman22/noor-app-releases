@@ -1,52 +1,40 @@
 {
-  "versionCode": 290,
-  "versionName": "2.9.0",
-  "apk": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/v2.9.0/Noor-2.9.0.apk",
-  "apkSha256": "3e609157abbaac26cf623c2e98decc1b5316b2c7fb1c4aa91a88c8a71285d201",
-  "notes": "نور بقى «نور الإيمان»: لون أزرق واحد، التقويم الهجري، متابعة الصلاة والصيام، رمضان، أسماء الله الحسنى، الزكاة، أذكار أكتر، وأسرع",
+  "versionCode": 300,
+  "versionName": "3.0.0",
+  "apk": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/v3.0.0/Noor-3.0.0.apk",
+  "apkSha256": "60acc589a31b1aaadcaf33b2aafa35a7bd370c42a654b956d522b76126683ea0",
+  "notes": "نور الإيمان ٣.٠: عباداتي، قراءات للصلاة، النوافل، القبلة، والورد بذاكرته — وأخف وأسرع",
   "web": {
-    "build": 290,
-    "version": "2.9.0",
-    "zip": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/v2.9.0/noor-web-2.9.0.zip",
-    "sha256": "a10424c270f5f0cdee59cc7e176816b651699ff1d382fb365222962c12412a9e",
-    "minNative": 290
+    "build": 300,
+    "version": "3.0.0",
+    "zip": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/v3.0.0/noor-web-3.0.0.zip",
+    "sha256": "6ed002e7170c8aa1c2e11fcf39674ee9a80c1271748dfcbac6711c4af72bd135",
+    "minNative": 300
   },
   "whatsNew": [
     [
-      "💙",
-      "نور الإيمان: اسم جديد ولون أزرق"
+      "🤲",
+      "عباداتي: الفرائض والنوافل والورد"
     ],
     [
-      "📅",
-      "التقويم الهجري والمناسبات"
+      "📖",
+      "قراءات للصلاة تحفظها"
     ],
     [
-      "✅",
-      "متابعة الصلاة والصيام"
+      "⭐",
+      "النوافل وفضلها"
     ],
     [
-      "🌙",
-      "رمضان والإمساكية"
+      "🕋",
+      "قبلة جديدة"
     ],
     [
-      "✨",
-      "أسماء الله الحسنى والزكاة والمساجد"
+      "🔖",
+      "نكمّل من حيث وقفنا؟"
     ],
     [
-      "📿",
-      "أذكار أكتر"
-    ],
-    [
-      "🎨",
-      "شكل أهدى وأوضح وخط عصري"
-    ],
-    [
-      "🔔",
-      "التنبيه بيتقال علطول من غير نغمة"
-    ],
-    [
-      "⚡",
-      "أسرع وأنعم"
+      "🔕",
+      "الصوت مش بيوطى بعد الأذان"
     ]
   ],
   "voices": {},
