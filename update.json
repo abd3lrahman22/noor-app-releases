@@ -12,6 +12,26 @@
     "minNative": 310
   },
   "whatsNew": [],
-  "voices": {},
-  "voiceList": []
+  "voices": {
+    "sheikh_fusha": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/voices/voice-sheikh_fusha.zip",
+    "sheikh_khashe3": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/voices/voice-sheikh_khashe3.zip",
+    "sheikh_masri": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/voices/voice-sheikh_masri.zip"
+  },
+  "voiceList": [
+    [
+      "sheikh_masri",
+      "شيخ مصري",
+      "شيخ الحتة — بالمصري ودافي وقريب للقلب"
+    ],
+    [
+      "sheikh_fusha",
+      "شيخ بالفصحى",
+      "فصحى هادية وحنينة بصوت شيخ كبير"
+    ],
+    [
+      "sheikh_khashe3",
+      "الشيخ الخاشع",
+      "فصحى عميقة وخاشعة — أعلى صوت فيهم"
+    ]
+  ]
 }
