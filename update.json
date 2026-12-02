@@ -1,44 +1,24 @@
 {
-  "versionCode": 320,
-  "versionName": "3.2.0",
-  "apk": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/v3.2.0/Noor-3.2.0.apk",
-  "apkSha256": "df2c2a462e4dec1fa977368d223328743a8aee640c3feb7fc843124fc8f26333",
-  "notes": "الحفظ والتسميع بصوتك، الورد بيقف عند مقداره، شارك كصورة، مساجد قريبة على الخريطة وتوديك بالمشي، ظبط الموبايل خطوة بخطوة، وأكتر من ٣٢٠٠ حديث",
+  "versionCode": 321,
+  "versionName": "3.2.1",
+  "apk": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/v3.2.1/Noor-3.2.1.apk",
+  "apkSha256": "98c04200f0cfba0e73fe3fd022fcf562bd4f350a69937720a35314fbd4375666",
+  "notes": "شاشة الأذان بفيديو حقيقي وقم إلى صلاتك",
   "web": {
-    "build": 320,
-    "version": "3.2.0",
-    "zip": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/v3.2.0/noor-web-320.zip",
-    "sha256": "0b3f8b3bf4e282841db17670662685c82882f391dc90829aa7a269ee90f2fb50",
-    "minNative": 320
+    "build": 321,
+    "version": "3.2.1",
+    "zip": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/v3.2.1/noor-web-321.zip",
+    "sha256": "919252b86ddc40e35c2262ce94b3643484dd58c0b1bc2080f835c5eb6cbd758e",
+    "minNative": 321
   },
   "whatsNew": [
     [
-      "🎙️",
-      "الحفظ والتسميع"
-    ],
-    [
-      "📖",
-      "الورد بيقف عند مقداره"
-    ],
-    [
-      "🖼️",
-      "شارك كصورة"
+      "🎬",
+      "شاشة الأذان بفيديو حقيقي"
     ],
     [
       "🕌",
-      "مساجد قريبة منك"
-    ],
-    [
-      "🎚️",
-      "سرعة المصحف بحرية"
-    ],
-    [
-      "📜",
-      "أكتر من ٣٢٠٠ حديث صحيح"
-    ],
-    [
-      "🤲",
-      "١٠٧ قراءة للصلاة"
+      "قم إلى صلاتك"
     ]
   ],
   "voices": {
