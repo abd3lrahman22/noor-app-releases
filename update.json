@@ -1,24 +1,44 @@
 {
-  "versionCode": 321,
-  "versionName": "3.2.1",
-  "apk": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/v3.2.1/Noor-3.2.1.apk",
-  "apkSha256": "98c04200f0cfba0e73fe3fd022fcf562bd4f350a69937720a35314fbd4375666",
-  "notes": "شاشة الأذان بفيديو حقيقي وقم إلى صلاتك",
+  "versionCode": 330,
+  "versionName": "3.3.0",
+  "apk": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/v3.3.0/Noor-3.3.0.apk",
+  "apkSha256": "2d0bbdc2abc71e73155f41b03bd1997d9f7e3005b34438fa1a7119c0e635e513",
+  "notes": "شاشة أذان جديدة بفيديو حقيقي، المصحف أثبت، ردّد ورا الشيخ، الأحاديث القدسية، السنة بعد كل صلاة، مؤذنين جدد، وضيف مسجدك",
   "web": {
-    "build": 321,
-    "version": "3.2.1",
-    "zip": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/v3.2.1/noor-web-321.zip",
-    "sha256": "919252b86ddc40e35c2262ce94b3643484dd58c0b1bc2080f835c5eb6cbd758e",
-    "minNative": 321
+    "build": 330,
+    "version": "3.3.0",
+    "zip": "https://github.com/abd3lrahman22/noor-app-releases/releases/download/v3.3.0/noor-web-330.zip",
+    "sha256": "275cc2aa1b490e769f9d22a38a214e66a2cddabce713f67b29f4d1d8fbe770bc",
+    "minNative": 330
   },
   "whatsNew": [
     [
-      "🎬",
-      "شاشة الأذان بفيديو حقيقي"
+      "🕌",
+      "شاشة أذان جديدة"
     ],
     [
-      "🕌",
-      "قم إلى صلاتك"
+      "📖",
+      "المصحف أثبت"
+    ],
+    [
+      "🎙️",
+      "ردّد ورا الشيخ"
+    ],
+    [
+      "📜",
+      "الأحاديث القدسية"
+    ],
+    [
+      "🤲",
+      "السنة بعد كل صلاة"
+    ],
+    [
+      "🔊",
+      "مؤذنين تانيين"
+    ],
+    [
+      "📍",
+      "ضيف مسجدك"
     ]
   ],
   "voices": {
